@@ -1,7 +1,7 @@
 Summary:	A Chess Engine
 Name:		phalanx
 Version:	25
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		Games/Boards
 URL:		https://dusan.freeshell.org/phalanx/
@@ -29,7 +29,7 @@ bzip2 -dc %{SOURCE1} > sbook.phalanx
 bzip2 -dc %{SOURCE2} > learn.phalanx
 bzip2 -dc %{SOURCE3} > phalanx.sh
 
-%patch0 -p1
+%patch 0 -p1
 
 %build
 %make	CFLAGS='%optflags -ffast-math' \
